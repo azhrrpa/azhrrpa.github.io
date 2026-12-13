@@ -3,17 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portofolio Az Zahra Putri Andrea, mahasiswa Information Technology: project analisis data, aplikasi web, dan pengalaman kerja.">
-<meta property="og:title" content="Portofolio Az Zahra Putri Andrea">
-<meta property="og:description" content="Portofolio Az Zahra Putri Andrea, mahasiswa Information Technology: project analisis data, aplikasi web, dan pengalaman kerja.">
-<meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F4E79'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EAZ%3C/text%3E%3C/svg%3E">
 <title>Portofolio Az Zahra Putri Andrea</title>
+<meta name="description" content="Portofolio Az Zahra Putri Andrea: aplikasi web, analisis data, dan pengalaman QA dan dokumentasi.">
+<meta property="og:title" content="Portofolio Az Zahra Putri Andrea">
+<meta property="og:description" content="Aplikasi web, analisis data, dan pengalaman QA dan dokumentasi.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F4E79'/%3E%3Ctext x='16' y='22' font-size='16' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EAZ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
-/* Layout: satu kolom 62rem; di layar lebar tiap section punya kolom label di kiri, di HP label naik ke atas. Kartu hanya untuk project. */
 :root {
   --paper: #F5F7F9;
   --surface: #FFFFFF;
@@ -41,11 +40,11 @@
 
 * { box-sizing: border-box; }
 body {
+  margin: 0;
   background: var(--paper); color: var(--ink);
   font: 400 1rem/1.6 var(--f-body);
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
-  padding-block: 0;
 }
 .wrap { max-width: 62rem; margin: 0 auto; padding-block: 2.5rem 4rem; display: grid; gap: 3.25rem; }
 a { color: var(--accent); text-underline-offset: 3px; }
@@ -82,6 +81,7 @@ section > .label { padding-top: .35rem; }
 .chips li { font: 400 .8rem/1.3 var(--f-mono); border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: .2rem .5rem; }
 
 /* Projects */
+.group-label { font: 500 .72rem var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); margin-top: .4rem; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1.25rem; display: grid; gap: .85rem; align-content: start; min-width: 0; }
 .card h3 { font-size: 1.25rem; font-weight: 600; }
 .card .sub { color: var(--ink-2); font-size: .95rem; margin-top: -.55rem; }
@@ -100,7 +100,7 @@ section > .label { padding-top: .35rem; }
 .gallery figcaption { font: 400 .76rem/1.45 var(--f-mono); color: var(--ink-2); }
 @media (max-width: 520px) { .gallery { grid-template-columns: 1fr; } }
 
-/* Online Retail */
+/* Data project */
 .feature { padding: 1.5rem; gap: 1.25rem; }
 .cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 2rem; }
 @media (max-width: 760px) { .cols { grid-template-columns: 1fr; } }
@@ -146,36 +146,25 @@ footer h2 { font-size: 1.5rem; }
 @media print {
   @page { size: A4; margin: 12mm 13mm; }
   :root { --paper: #fff; --surface: #fff; --code-bg: #F2F5F8; --ink: #15202B; --ink-2: #4B5867; --line: #D5DCE4; --accent: #1F4E79; --accent-soft: #E2EBF5; --mark: #A8650F; color-scheme: light; }
-  html { font-size: 12.5px; }
-  body { font-size: 1rem; padding: 0; }
-  /* Block flow for reliable page breaks; grids stay only inside small pieces */
+  body { font-size: 9.5pt; padding: 0; }
   .wrap, section, .body.stack, .body.entries, .card { display: block; }
   .wrap { padding-block: 0; max-width: none; }
-  .wrap > * + * { margin-top: .75rem; }
-  header { gap: .45rem; }
-  header h1 { font-size: 22pt; }
-  .entry ul { margin-top: .15rem; gap: .1rem; }
-  .skills { gap: .7rem 1.5rem; }
-  .chips li { padding: .1rem .4rem; }
-  .body.entries.edu { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem 2rem; }
-  .body.entries.edu > * + * { margin-top: 0; }
+  .wrap > * + * { margin-top: 1.3rem; }
   .copy, footer { display: none !important; }
-  section { padding-top: .6rem; }
-  section > .label { display: block; padding: 0 0 .4rem; }
-  .entries > * + * { margin-top: .45rem; }
+  section { padding-top: 1rem; }
+  section > .label { display: block; padding: 0 0 .6rem; }
+  .group-label { margin-top: .6rem; }
+  .entries > * + * { margin-top: .9rem; }
   .card { padding: 1rem 1.1rem; }
   .card > * + * { margin-top: .75rem; }
   .card .sub { margin-top: .15rem; }
   .card, .entry, figure, tr, .bar, .cols, .gallery, .tbl-wrap, pre.code, .points { break-inside: avoid; }
   .card.feature { break-inside: auto; }
   section.projects { break-before: page; }
-  section.projects .card + .card { break-before: page; }
-  section.projects .card.ml { break-before: avoid; margin-top: 1rem; }
+  section.projects .card + .card { break-before: auto; margin-top: 1rem; }
   pre.code { white-space: pre-wrap; }
   .gallery a { text-decoration: none; }
 }
-.downloads a { font-weight: 500; }
-@media print { .downloads { display: none !important; } }
 </style>
 </head>
 <body>
@@ -185,7 +174,7 @@ footer h2 { font-size: 1.5rem; }
     <span class="label">Portofolio</span>
     <h1>Az Zahra Putri Andrea</h1>
     <p class="role">Mahasiswa S1 Information Technology · Asia e University</p>
-    <p class="intro">Halo, saya Zahra. Saat ini saya sedang menyelesaikan kuliah S1 Information Technology di Asia e University (kuliah online, jadwalnya di akhir pekan), dan sudah menyelesaikan Advanced Diploma in Data Analytics. Saya tertarik di bidang data, dan beberapa kali juga ikut mereview aplikasi, menyusun dokumentasi sistem, dan membuat aplikasi web. Di bawah ini beberapa project yang pernah saya kerjakan.</p>
+    <p class="intro">Halo, saya Zahra. Saya sedang menyelesaikan S1 Information Technology di Asia e University secara online, dan sudah menyelesaikan Advanced Diploma in Data Analytics. Saya suka membuat aplikasi web, dan saya juga tertarik pada analisis data. Di bawah ini project yang sudah saya kerjakan.</p>
     <div class="meta">
       <span class="status">Sedang mencari magang</span>
       <span>Depok, Jawa Barat</span>
@@ -195,26 +184,22 @@ footer h2 { font-size: 1.5rem; }
       <span class="mono">+62 823-8742-8503</span>
       <a href="https://github.com/azhrrpa" target="_blank" rel="noopener">github.com/azhrrpa</a>
     </div>
-    <div class="contact downloads">
-      <a href="Portofolio_Az_Zahra_Putri_Andrea.pdf" download>Unduh portofolio (PDF)</a>
-      <a href="CV_Az_Zahra_Putri_Andrea.pdf" download>Unduh CV (PDF)</a>
-    </div>
   </header>
 
   <section aria-labelledby="h-skill">
     <span class="label" id="h-skill">Skill</span>
     <div class="body skills">
       <div>
+        <h3>Web</h3>
+        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>Laravel</li><li>CodeIgniter 4</li></ul>
+      </div>
+      <div>
         <h3>Data</h3>
-        <ul class="chips"><li>Python (pandas)</li><li>SQL</li><li>Excel</li><li>PivotTable</li><li>VLOOKUP</li><li>Power BI</li><li>Looker Studio</li><li>RStudio</li></ul>
+        <ul class="chips"><li>Python (pandas)</li><li>SQL</li><li>Excel</li><li>Power BI</li><li>Looker Studio</li><li>RStudio</li></ul>
       </div>
       <div>
         <h3>Testing &amp; dokumentasi</h3>
-        <ul class="chips"><li>Review aplikasi</li><li>Testing</li><li>Dokumentasi sistem</li><li>Troubleshooting</li><li>Flowchart (Draw.io)</li></ul>
-      </div>
-      <div>
-        <h3>Web</h3>
-        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>Laravel</li><li>CodeIgniter 4</li></ul>
+        <ul class="chips"><li>Review aplikasi</li><li>Testing manual</li><li>Dokumentasi sistem</li><li>Troubleshooting</li><li>Flowchart (Draw.io)</li></ul>
       </div>
       <div>
         <h3>Lainnya</h3>
@@ -227,10 +212,74 @@ footer h2 { font-size: 1.5rem; }
     <span class="label" id="h-proj">Project</span>
     <div class="body stack">
 
+      <div class="group-label">Aplikasi web</div>
+
+      <article class="card">
+        <span class="kind">Web · Proyek akhir kuliah · Selesai</span>
+        <h3>PlayCourt</h3>
+        <p class="sub">Website booking lapangan olahraga</p>
+        <p>PlayCourt adalah website untuk booking lapangan badminton dan futsal. Ini proyek akhir kuliah saya, dan sekarang sudah selesai. Pengguna memilih lapangan dan tanggal, lalu memilih 1 sampai 4 jam berurutan. Harga di jam ramai naik otomatis sesuai aturan tiap olahraga. Karena dipakai untuk pengguna di Indonesia dan Malaysia, harga bisa ditampilkan dalam Rupiah atau Ringgit.</p>
+        <div class="gallery" style="--r: 1.6">
+          <figure class="main"><a href="img/playcourt-home.jpg" target="_blank" rel="noopener"><img src="img/playcourt-home.jpg" width="875" height="471" alt="Halaman utama PlayCourt dengan tombol Book a Court dan pilihan mata uang RM/IDR"></a><figcaption>Halaman utama, bisa ganti mata uang RM / IDR</figcaption></figure>
+          <figure><a href="img/playcourt-courts.jpg" target="_blank" rel="noopener"><img src="img/playcourt-courts.jpg" width="863" height="478" alt="Daftar lapangan yang masih punya jam kosong hari ini"></a><figcaption>Lapangan yang masih kosong hari ini</figcaption></figure>
+          <figure><a href="img/playcourt-booking.jpg" target="_blank" rel="noopener"><img src="img/playcourt-booking.jpg" width="868" height="577" alt="Halaman booking: pilih tanggal dan jam, jam ramai ditandai, total harga di samping"></a><figcaption>Pilih tanggal dan jam, total harga muncul di samping</figcaption></figure>
+        </div>
+        <ul class="chips"><li>Laravel</li><li>PHP</li><li>MySQL</li></ul>
+      </article>
+
+      <article class="card">
+        <span class="kind">Web · Data · Machine learning</span>
+        <h3>NusaLogix</h3>
+        <p class="sub">Aplikasi prediksi keterlambatan pengiriman</p>
+        <p>Aplikasi ini memprediksi apakah pengiriman kontainer berisiko terlambat. Saya mulai dari analisis datanya, membuat modelnya, lalu memasukkan model itu ke aplikasi web. Fitur utamanya:</p>
+        <ul class="points">
+          <li>Upload file CSV atau XLSX untuk memprediksi banyak order sekaligus.</li>
+          <li>Tambah, ubah, dan hapus order. Setiap pengguna hanya bisa melihat order miliknya sendiri.</li>
+          <li>Halaman insight untuk tiap order, berisi label risiko, persentase kemungkinan terlambat, alasannya, dan saran yang bisa dilakukan.</li>
+        </ul>
+        <div class="gallery" style="--r: 2.4">
+          <figure class="main"><a href="img/nusalogix-insight.jpg" target="_blank" rel="noopener"><img src="img/nusalogix-insight.jpg" width="1188" height="404" alt="Halaman insight order: risiko High, kemungkinan terlambat 84,3%, alasan, dan saran mitigasi"></a><figcaption>Halaman insight: risiko, kemungkinan terlambat, alasan, dan saran</figcaption></figure>
+          <figure><a href="img/nusalogix-upload.jpg" target="_blank" rel="noopener"><img src="img/nusalogix-upload.jpg" width="1174" height="527" alt="Form upload file CSV atau XLSX untuk prediksi"></a><figcaption>Upload data untuk prediksi</figcaption></figure>
+          <figure><a href="img/nusalogix-orders.jpg" target="_blank" rel="noopener"><img src="img/nusalogix-orders.jpg" width="1180" height="369" alt="Tabel order dengan label risiko dan tombol aksi"></a><figcaption>Daftar order dengan label risiko</figcaption></figure>
+        </div>
+        <ul class="chips"><li>Python</li><li>SQLite</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        <div class="links"><a href="https://bit.ly/projectAkhirAnalisis" target="_blank" rel="noopener">Lihat project</a></div>
+      </article>
+
+      <article class="card">
+        <span class="kind">Desain · Web · Mobile</span>
+        <h3>Ties Pharmacy App</h3>
+        <p class="sub">Aplikasi apotek online</p>
+        <p>Saya mulai dari merancang alur dan tampilannya di Draw.io dan Figma, lalu membuat versi web dan mobile. Pengguna bisa melihat katalog obat, memasukkan produk ke keranjang, dan checkout dengan memilih jasa pengiriman dan metode pembayaran.</p>
+        <div class="gallery" style="--r: 2.2">
+          <figure class="main"><a href="img/pharmacy-catalog.jpg" target="_blank" rel="noopener"><img src="img/pharmacy-catalog.jpg" width="651" height="348" alt="Katalog produk apotek dengan deskripsi, harga, dan tombol tambah ke keranjang"></a><figcaption>Katalog produk</figcaption></figure>
+          <figure><a href="img/pharmacy-cart.jpg" target="_blank" rel="noopener"><img src="img/pharmacy-cart.jpg" width="618" height="278" alt="Keranjang belanja dengan subtotal dan total harga"></a><figcaption>Keranjang belanja</figcaption></figure>
+          <figure><a href="img/pharmacy-checkout.jpg" target="_blank" rel="noopener"><img src="img/pharmacy-checkout.jpg" width="607" height="279" alt="Halaman checkout dengan pilihan pengiriman dan metode pembayaran"></a><figcaption>Checkout</figcaption></figure>
+        </div>
+        <ul class="chips"><li>Figma</li><li>Draw.io</li><li>PHP</li><li>JavaScript</li></ul>
+        <div class="links"><a href="https://bit.ly/FigmaAppliction" target="_blank" rel="noopener">Desain</a><a href="https://bit.ly/WebsiteApplicationPharmacy" target="_blank" rel="noopener">Web</a><a href="https://bit.ly/ProjectMAP" target="_blank" rel="noopener">Mobile</a></div>
+      </article>
+
+      <article class="card">
+        <span class="kind">Web</span>
+        <h3>CITYCAR RENT</h3>
+        <p class="sub">Website usaha rental mobil</p>
+        <p>Website untuk usaha rental mobil yang saya buat dengan CodeIgniter 4. Isinya profil usaha, daftar layanan (antar jemput bandara, city tour, drop off luar kota, dan sewa sopir), daftar mobil yang bisa difilter per kategori lengkap dengan harga sewa 12 dan 24 jam, info terbaru, dan kontak. Data mobil dan layanan disimpan di MySQL, dan pemesanan diarahkan ke WhatsApp.</p>
+        <div class="gallery" style="--r: 1.5">
+          <figure class="main"><a href="img/rental-home.jpg" target="_blank" rel="noopener"><img src="img/rental-home.jpg" width="1395" height="926" alt="Halaman utama CITYCAR RENT dengan banner promo dan profil usaha"></a><figcaption>Halaman utama dan profil usaha</figcaption></figure>
+          <figure><a href="img/rental-services.jpg" target="_blank" rel="noopener"><img src="img/rental-services.jpg" width="1392" height="924" alt="Daftar layanan: antar jemput bandara, city tour, drop off luar kota, sewa sopir harian"></a><figcaption>Daftar layanan</figcaption></figure>
+          <figure><a href="img/rental-cars.jpg" target="_blank" rel="noopener"><img src="img/rental-cars.jpg" width="1395" height="919" alt="Daftar mobil dengan kapasitas, harga 12 dan 24 jam, status, dan tombol pesan via WhatsApp"></a><figcaption>Daftar mobil dan harga sewa</figcaption></figure>
+        </div>
+        <ul class="chips"><li>CodeIgniter 4</li><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
+        <div class="links"><a href="https://github.com/azhrrpa/rentalMobil" target="_blank" rel="noopener">Lihat di GitHub</a></div>
+      </article>
+
+      <div class="group-label">Analisis data dan machine learning</div>
+
       <article class="card feature">
         <span class="kind">Project data · Python &amp; SQL</span>
         <h3>Analisis Data Online Retail</h3>
-        <p>Di project ini saya membersihkan dan menganalisis data transaksi toko online dari Inggris (Desember 2010 sampai Desember 2011) dari UCI Machine Learning Repository. Datanya cukup berantakan: transaksi yang dibatalkan tercampur dengan penjualan, ada catatan gudang, biaya ongkir, data dobel, dan banyak CustomerID yang kosong. Datanya saya rapikan pakai pandas, lalu saya analisis pakai SQL.</p>
+        <p>Project ini memakai data transaksi toko online dari Inggris (Desember 2010 sampai Desember 2011) dari UCI Machine Learning Repository. Datanya cukup berantakan. Ada transaksi yang dibatalkan, catatan gudang, biaya ongkir, data dobel, dan banyak CustomerID yang kosong. Saya rapikan datanya pakai pandas, lalu menganalisisnya dengan SQL.</p>
 
         <div>
           <h4>Proses cleaning</h4>
@@ -288,16 +337,16 @@ footer h2 { font-size: 1.5rem; }
           <div>
             <h4>Yang saya temukan</h4>
             <ul>
-              <li>Produk "Paper Craft, Little Birdie" awalnya kelihatan paling laris (80.995 unit). Setelah saya cek, ternyata semuanya dari satu transaksi borongan oleh satu customer, jadi angka ini sebaiknya tidak langsung dipakai untuk menentukan stok.</li>
-              <li>Revenue naik dari £1,03 juta di bulan September menjadi £1,45 juta di bulan November 2011, kemungkinan karena musim belanja menjelang Natal.</li>
-              <li>Sekitar 25% data (132.220 baris) tidak punya CustomerID. Data ini tidak saya hapus, tapi saya tandai "Unknown" supaya masih bisa dipakai untuk analisis produk.</li>
+              <li>"Paper Craft, Little Birdie" awalnya kelihatan paling laris (80.995 unit). Setelah saya cek, semua unitnya berasal dari satu transaksi borongan oleh satu customer. Jadi angka ini sebaiknya tidak langsung dipakai untuk menentukan stok.</li>
+              <li>Revenue naik dari £1,03 juta di September menjadi £1,45 juta di November 2011, kemungkinan karena musim belanja menjelang Natal.</li>
+              <li>Sekitar 25% data (132.220 baris) tidak punya CustomerID. Data ini tidak saya hapus, tapi saya beri label "Unknown" supaya tetap bisa dipakai untuk analisis produk.</li>
             </ul>
           </div>
           <div>
             <h4>Saran saya</h4>
             <ul>
               <li>Cek dulu transaksi borongan yang sangat besar sebelum dimasukkan ke laporan penjualan.</li>
-              <li>Rapikan penulisan StockCode di sistem. Contohnya, 15056BL dan 15056bl sempat terhitung sebagai dua produk berbeda.</li>
+              <li>Rapikan penulisan StockCode. Contohnya 15056BL dan 15056bl sempat terhitung sebagai dua produk berbeda.</li>
               <li>Siapkan stok dan promo sebelum bulan September.</li>
             </ul>
           </div>
@@ -307,73 +356,12 @@ footer h2 { font-size: 1.5rem; }
       </article>
 
       <article class="card">
-        <span class="kind">Proyek akhir kuliah · Masih dikerjakan</span>
-        <h3>PlayCourt</h3>
-        <p class="sub">Website booking lapangan olahraga</p>
-        <p>Ini proyek akhir kuliah saya. PlayCourt adalah website untuk booking lapangan olahraga seperti badminton, futsal, dan padel. Pengguna memilih lapangan dan tanggal, lalu memilih 1 sampai 4 jam berurutan. Di jam ramai harganya otomatis lebih mahal, sesuai aturan yang dibuat untuk tiap olahraga (berdasarkan jenis hari dan jam). Karena sistemnya untuk pengguna di Indonesia dan Malaysia, harga bisa ditampilkan dalam Rupiah atau Ringgit.</p>
-        <div class="gallery" style="--r: 1.6">
-          <figure class="main"><a href="img/playcourt-home.jpg" target="_blank" rel="noopener"><img src="img/playcourt-home.jpg" width="875" height="471" alt="Halaman utama PlayCourt dengan tombol Book a Court dan pilihan mata uang RM/IDR"></a><figcaption>Halaman utama, bisa ganti mata uang RM / IDR</figcaption></figure>
-          <figure><a href="img/playcourt-courts.jpg" target="_blank" rel="noopener"><img src="img/playcourt-courts.jpg" width="863" height="478" alt="Daftar lapangan yang masih punya jam kosong hari ini"></a><figcaption>Lapangan yang masih kosong hari ini</figcaption></figure>
-          <figure><a href="img/playcourt-booking.jpg" target="_blank" rel="noopener"><img src="img/playcourt-booking.jpg" width="868" height="577" alt="Halaman booking: pilih tanggal dan jam, jam ramai ditandai, total harga di samping"></a><figcaption>Pilih tanggal dan jam, total harga muncul di samping</figcaption></figure>
-        </div>
-        <ul class="chips"><li>Laravel</li><li>PHP</li><li>MySQL</li></ul>
-      </article>
-
-      <article class="card">
-        <span class="kind">Data · Machine learning · Web</span>
-        <h3>NusaLogix</h3>
-        <p class="sub">Aplikasi prediksi keterlambatan pengiriman</p>
-        <p>Aplikasi ini saya buat untuk memprediksi apakah pengiriman kontainer berisiko terlambat. Saya mulai dari analisis data, membuat model prediksi, lalu memasukkannya ke dalam aplikasi web. Fitur utamanya:</p>
-        <ul class="points">
-          <li>Upload file CSV/XLSX untuk memprediksi banyak order sekaligus.</li>
-          <li>Tambah, ubah, dan hapus order. Setiap pengguna hanya bisa melihat order miliknya sendiri.</li>
-          <li>Halaman insight untuk tiap order, berisi label risiko, persentase kemungkinan terlambat, alasannya, dan saran yang bisa dilakukan.</li>
-        </ul>
-        <div class="gallery" style="--r: 2.4">
-          <figure class="main"><a href="img/nusalogix-insight.jpg" target="_blank" rel="noopener"><img src="img/nusalogix-insight.jpg" width="1188" height="404" alt="Halaman insight order: risiko High, kemungkinan terlambat 84,3%, alasan, dan saran mitigasi"></a><figcaption>Halaman insight: risiko, kemungkinan terlambat, alasan, dan saran</figcaption></figure>
-          <figure><a href="img/nusalogix-upload.jpg" target="_blank" rel="noopener"><img src="img/nusalogix-upload.jpg" width="1174" height="527" alt="Form upload file CSV atau XLSX untuk prediksi"></a><figcaption>Upload data untuk prediksi</figcaption></figure>
-          <figure><a href="img/nusalogix-orders.jpg" target="_blank" rel="noopener"><img src="img/nusalogix-orders.jpg" width="1180" height="369" alt="Tabel order dengan label risiko dan tombol aksi"></a><figcaption>Daftar order dengan label risiko</figcaption></figure>
-        </div>
-        <ul class="chips"><li>Python</li><li>SQLite</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-        <div class="links"><a href="https://bit.ly/projectAkhirAnalisis" target="_blank" rel="noopener">Lihat project</a></div>
-      </article>
-
-      <article class="card ml">
         <span class="kind">Machine learning</span>
         <h3>Model Klasifikasi</h3>
-        <p>Di project ini saya mencoba tiga algoritma klasifikasi, yaitu SVM, KNN, dan Decision Tree, lalu membandingkan hasilnya. Akurasi terbaik yang saya dapat 93%.</p>
+        <p>Di project ini saya mencoba tiga algoritma klasifikasi, yaitu SVM, KNN, dan Decision Tree, lalu membandingkan hasilnya. Akurasi terbaik yang saya dapat adalah 93%.</p>
         <ul class="chips"><li>Python</li><li>SVM</li><li>KNN</li><li>Decision Tree</li></ul>
         <div class="links"><a href="https://bit.ly/ProjectMLearn" target="_blank" rel="noopener">Lihat project</a></div>
       </article>
-
-      <article class="card">
-        <span class="kind">Desain · Web · Mobile</span>
-        <h3>Ties Pharmacy App</h3>
-        <p class="sub">Aplikasi apotek online</p>
-        <p>Saya mulai dari merancang alur dan tampilan aplikasi di Draw.io dan Figma, lalu membuat versi web dan mobile-nya. Pengguna bisa melihat katalog obat, memasukkan produk ke keranjang, lalu checkout dengan memilih jasa pengiriman dan metode pembayaran.</p>
-        <div class="gallery" style="--r: 2.2">
-          <figure class="main"><a href="img/pharmacy-catalog.jpg" target="_blank" rel="noopener"><img src="img/pharmacy-catalog.jpg" width="651" height="348" alt="Katalog produk apotek dengan deskripsi, harga, dan tombol tambah ke keranjang"></a><figcaption>Katalog produk</figcaption></figure>
-          <figure><a href="img/pharmacy-cart.jpg" target="_blank" rel="noopener"><img src="img/pharmacy-cart.jpg" width="618" height="278" alt="Keranjang belanja dengan subtotal dan total harga"></a><figcaption>Keranjang belanja</figcaption></figure>
-          <figure><a href="img/pharmacy-checkout.jpg" target="_blank" rel="noopener"><img src="img/pharmacy-checkout.jpg" width="607" height="279" alt="Halaman checkout dengan pilihan pengiriman dan metode pembayaran"></a><figcaption>Checkout</figcaption></figure>
-        </div>
-        <ul class="chips"><li>Figma</li><li>Draw.io</li><li>PHP</li><li>JavaScript</li></ul>
-        <div class="links"><a href="https://bit.ly/FigmaAppliction" target="_blank" rel="noopener">Desain</a><a href="https://bit.ly/WebsiteApplicationPharmacy" target="_blank" rel="noopener">Web</a><a href="https://bit.ly/ProjectMAP" target="_blank" rel="noopener">Mobile</a></div>
-      </article>
-
-      <article class="card">
-        <span class="kind">Web</span>
-        <h3>CITYCAR RENT</h3>
-        <p class="sub">Website usaha rental mobil</p>
-        <p>Website untuk usaha rental mobil yang saya buat dengan CodeIgniter 4. Isinya profil usaha, daftar layanan (antar jemput bandara, city tour, drop off luar kota, sewa sopir), daftar mobil yang bisa difilter per kategori lengkap dengan harga sewa 12 dan 24 jam, info terbaru, dan kontak. Data mobil dan layanan disimpan di database MySQL, dan pemesanan diarahkan ke WhatsApp.</p>
-        <div class="gallery" style="--r: 1.5">
-          <figure class="main"><a href="img/rental-home.jpg" target="_blank" rel="noopener"><img src="img/rental-home.jpg" width="1395" height="926" alt="Halaman utama CITYCAR RENT dengan banner promo dan profil usaha"></a><figcaption>Halaman utama dan profil usaha</figcaption></figure>
-          <figure><a href="img/rental-services.jpg" target="_blank" rel="noopener"><img src="img/rental-services.jpg" width="1392" height="924" alt="Daftar layanan: antar jemput bandara, city tour, drop off luar kota, sewa sopir harian"></a><figcaption>Daftar layanan</figcaption></figure>
-          <figure><a href="img/rental-cars.jpg" target="_blank" rel="noopener"><img src="img/rental-cars.jpg" width="1395" height="919" alt="Daftar mobil dengan kapasitas, harga 12 dan 24 jam, status, dan tombol pesan via WhatsApp"></a><figcaption>Daftar mobil dan harga sewa</figcaption></figure>
-        </div>
-        <ul class="chips"><li>CodeIgniter 4</li><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
-        <div class="links"><a href="https://github.com/azhrrpa/rentalMobil" target="_blank" rel="noopener">Lihat di GitHub</a></div>
-      </article>
-
     </div>
   </section>
 
@@ -412,7 +400,7 @@ footer h2 { font-size: 1.5rem; }
 
   <section aria-labelledby="h-edu">
     <span class="label" id="h-edu">Pendidikan &amp; sertifikat</span>
-    <div class="body entries edu">
+    <div class="body entries">
       <div class="entry"><h3>S1 Information Technology</h3><span class="when">2023 – sekarang</span><span class="org">Asia e University, Malaysia</span></div>
       <div class="entry"><h3>Program Information Technology</h3><span class="when">2023 – 2025</span><span class="org">CEP-CCIT, Fakultas Teknik Universitas Indonesia</span></div>
       <div class="entry"><h3>Advanced Diploma in Data Analytics</h3><span class="when">Agu 2026</span><span class="org">NIIT FTUI Centre · 136 jam</span></div>
@@ -422,7 +410,7 @@ footer h2 { font-size: 1.5rem; }
 
   <footer>
     <h2>Kontak</h2>
-    <p>Kalau ada pertanyaan atau ingin ngobrol soal kesempatan magang, silakan hubungi saya:</p>
+    <p>Kalau ada pertanyaan atau mau ngobrol soal kesempatan magang, silakan hubungi saya:</p>
     <div class="contact">
       <span class="mono">azzahra.andrea05@gmail.com</span>
       <span class="mono">+62 823-8742-8503</span>
